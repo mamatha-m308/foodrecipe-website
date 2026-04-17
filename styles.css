@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+
+#navlist{
+    list-style: none;
+    font-size: 40px;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 10px;
+    margin-left: 10px;
+    
+}
+
+.container{
+    /* background-color: rgb(110, 147, 177); */
+    background-color: #423f3fa1;
+    background-image: linear-gradient(100deg, #252222f5 0%,#8085d0 100%);
+    height: 10vh;
+    width: 99vw;
+     
+}
+
+#paragraph{
+    font-size: 50px;
+    color: rgb(233, 233, 240);
+    margin:20px;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(244, 247, 249);
+}
+
+#navitems{
+    display: flex;
+    gap: 40px;
+    padding: 30px;
+}
+
+body{
+    background-color: #f0edf1;
+}
+
+.footerbox{
+    background-color: #423f3fa1;
+    background-image: linear-gradient(100deg, #252222f5 0%,#8085d0 100%);
+    width:100%;
+    justify-content: center;
+    margin: auto;
+    text-align: center;
+    min-height: 50px;
+    color: white;
+    font-size: 30px;
+}
+
+.contentbox{
+    width: 60%;
+    margin: auto;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 40px;
+    box-shadow: 3px 3px 30px black;
+      overflow: scroll;
+}
+
+.item{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.rightbox{
+    position: relative;
+    overflow: hidden;
+  
+}
+
+.rightbox img{
+    height: 400px;
+    width: 300px;
+    border-radius: 20px;
+}
+
+.rightbox:hover{
+    transform: scale(1.1);
+}
+
+.leftbox{
+    display: flex;
+    flex-direction: column;
+     gap: 20px;
+     font-size: 20px;
+}
+
+.rightbox .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(52, 48, 48, 0.845);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    opacity: 0;
+    transition: all 0.3s linear 0s;
+}
+
+.rightbox:hover .overlay{
+    opacity: 1;
+
+}
+
+.rightbox .overlay span{
+    color: aliceblue;
+}
